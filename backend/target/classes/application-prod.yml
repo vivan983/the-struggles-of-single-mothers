@@ -1,0 +1,30 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/tsosm_db?useSSL=true&serverTimezone=UTC&characterEncoding=UTF-8}
+    username: ${DB_USERNAME:tsosm_user}
+    password: ${DB_PASSWORD:}
+    hikari:
+      maximum-pool-size: 50
+      minimum-idle: 10
+
+app:
+  file:
+    upload-dir: ${FILE_UPLOAD_DIR:/var/uploads/tsosm}
+    storage-type: ${STORAGE_TYPE:local}
+    s3:
+      bucket-name: ${S3_BUCKET:tsosm-media}
+      region: ${S3_REGION:us-east-1}
+      access-key: ${S3_ACCESS_KEY:}
+      secret-key: ${S3_SECRET_KEY:}
+    cloudinary:
+      cloud-name: ${CLOUDINARY_CLOUD_NAME:}
+      api-key: ${CLOUDINARY_API_KEY:}
+      api-secret: ${CLOUDINARY_API_SECRET:}
+
+  cors:
+    allowed-origins: ${CORS_ORIGINS:https://tsosm.org}
+
+logging:
+  level:
+    root: WARN
+    com.tsosm: INFO

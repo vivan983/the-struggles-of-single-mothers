@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 160" width="500" height="160">
+  <defs>
+    <linearGradient id="whiteGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#FCD34D"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Circular Emblem -->
+  <circle cx="70" cy="75" r="62" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="70" cy="75" r="56" fill="none" stroke="url(#whiteGold)" stroke-width="1" stroke-dasharray="7 4" opacity="0.6"/>
+
+  <!-- Mother-Child Silhouette -->
+  <g transform="translate(70, 75)">
+    <path d="M-7,-38 C-18,-38 -26,-25 -28,-12 C-29,-4 -29,4 -26,10 C-22,16 -15,21 -8,24 C-5,25 -2,27 0,28 C2,27 5,25 8,24 C15,21 22,16 26,10 C29,4 29,-4 28,-12 C26,-25 18,-38 7,-38 Z"
+          fill="#FFFFFF" opacity="0.95"/>
+    <circle cx="0" cy="-44" r="8.5" fill="#FFFFFF" opacity="0.95"/>
+    <path d="M-25,-8 C-32,-4 -36,4 -34,12 C-32,18 -27,24 -21,26"
+          fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.95"/>
+    <path d="M25,-8 C32,-4 36,4 34,12 C32,18 27,24 21,26"
+          fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.95"/>
+    <g transform="translate(0, 7)">
+      <ellipse cx="0" cy="8" rx="10" ry="13.5" fill="url(#whiteGold)" opacity="0.9"/>
+      <circle cx="0" cy="-8.5" r="6" fill="url(#whiteGold)" opacity="0.9"/>
+      <path d="M-8.5,-4 C-12,-8 -11,-13.5 -7,-15" fill="none" stroke="url(#whiteGold)" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+      <path d="M8.5,-4 C12,-8 11,-13.5 7,-15" fill="none" stroke="url(#whiteGold)" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+    </g>
+    <path d="M0,-10 C-2.5,-15 -8.5,-15 -8.5,-10 C-8.5,-5 0,1.5 0,1.5 C0,1.5 8.5,-5 8.5,-10 C8.5,-15 2.5,-15 0,-10 Z"
+          fill="none" stroke="#F59E0B" stroke-width="1.2" opacity="0.5"/>
+  </g>
+
+  <!-- Separator -->
+  <line x1="155" y1="35" x2="155" y2="115" stroke="#FFFFFF" stroke-width="2" opacity="0.8"/>
+
+  <!-- SSM -->
+  <text x="180" y="68" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="60" font-weight="700" fill="#FFFFFF" letter-spacing="-2">SSM</text>
+  <circle cx="310" cy="48" r="3.5" fill="url(#whiteGold)"/>
+
+  <!-- Tagline UNDER SSM -->
+  <text x="180" y="88" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" fill="rgba(255,255,255,0.65)" letter-spacing="3">STRUGGLES OF SINGLE MOTHERS</text>
+  <line x1="180" y1="96" x2="355" y2="96" stroke="url(#whiteGold)" stroke-width="1.2" opacity="0.6"/>
+</svg>

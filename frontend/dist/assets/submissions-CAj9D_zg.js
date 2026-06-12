@@ -1,0 +1,1 @@
+import{i as t}from"./axios-Dr4bMg2K.js";const r={submitStory:s=>s instanceof FormData?t.post("/public/submissions",s,{headers:{"Content-Type":"multipart/form-data"}}):t.post("/public/submissions",s),trackStory:s=>t.get(`/public/submissions/track/${s}`),getAuthorNotifications:(s,i)=>t.get(`/public/notifications/${s}`,{params:i})};export{r as s};

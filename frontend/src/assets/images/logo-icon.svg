@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer circle -->
+  <circle cx="100" cy="100" r="92" fill="none" stroke="url(#blueGrad)" stroke-width="3.5"/>
+  <circle cx="100" cy="100" r="85" fill="none" stroke="url(#goldGrad)" stroke-width="1" stroke-dasharray="8 5" opacity="0.5"/>
+
+  <!-- Inner subtle ring -->
+  <circle cx="100" cy="100" r="78" fill="none" stroke="#1E3A8A" stroke-width="0.5" opacity="0.2"/>
+
+  <!-- Mother Silhouette -->
+  <g transform="translate(100, 95)">
+    <!-- Mother body - elegant protective curved form -->
+    <path d="M-10,-52 C-28,-52 -38,-35 -40,-18 C-42,-6 -42,6 -38,14 C-34,23 -24,30 -13,34 C-8,36 -3,38 0,40 C3,38 8,36 13,34 C24,30 34,23 38,14 C42,6 42,-6 40,-18 C38,-35 28,-52 10,-52 Z"
+          fill="url(#blueGrad)" opacity="0.9"/>
+
+    <!-- Mother head -->
+    <circle cx="0" cy="-62" r="12" fill="url(#blueGrad)" opacity="0.9"/>
+
+    <!-- Mother's left arm wrapping -->
+    <path d="M-37,-12 C-47,-6 -52,6 -49,18 C-46,27 -40,34 -32,37"
+          fill="none" stroke="url(#blueGrad)" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
+
+    <!-- Mother's right arm wrapping -->
+    <path d="M37,-12 C47,-6 52,6 49,18 C46,27 40,34 32,37"
+          fill="none" stroke="url(#blueGrad)" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
+
+    <!-- Child silhouette -->
+    <g transform="translate(0, 6)">
+      <ellipse cx="0" cy="14" rx="15" ry="20" fill="url(#goldGrad)" opacity="0.85"/>
+      <circle cx="0" cy="-12" r="9" fill="url(#goldGrad)" opacity="0.85"/>
+
+      <!-- Child arms reaching up toward mother -->
+      <path d="M-12,-7 C-17,-14 -16,-22 -10,-24" fill="none" stroke="url(#goldGrad)" stroke-width="3.5" stroke-linecap="round" opacity="0.7"/>
+      <path d="M12,-7 C17,-14 16,-22 10,-24" fill="none" stroke="url(#goldGrad)" stroke-width="3.5" stroke-linecap="round" opacity="0.7"/>
+    </g>
+
+    <!-- Heart in center -->
+    <path d="M0,-15 C-4,-22 -12,-22 -12,-14 C-12,-7 0,2 0,2 C0,2 12,-7 12,-14 C12,-22 4,-22 0,-15 Z"
+          fill="none" stroke="#F59E0B" stroke-width="2" opacity="0.5"/>
+  </g>
+</svg>
